@@ -43,7 +43,7 @@ The second line contains $n$ space-separated integers, $ar[i]$, the colors of th
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T23:36:28.519Z  
+**Submitted:** 2026-12-14T23:40:02.696Z  
 
 ```py
 #!/bin/python3
@@ -66,16 +66,11 @@ import sys
 def sockMerchant(n, ar):
     # Write your code here
     count = {}
-    count_sum = 0
     
-    for x in ar:
+    for x in ar: 
         count[x] = count.get(x,0) + 1
-        
-    for x in count.values():
-        count_sum += x//2
     
-    return count_sum 
-        
+    return(sum(x//2 for x in count.values()))        
         
 
 if __name__ == '__main__':
