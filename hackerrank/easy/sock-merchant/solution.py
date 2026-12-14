@@ -18,16 +18,11 @@ import sys
 def sockMerchant(n, ar):
     # Write your code here
     count = {}
-    count_sum = 0
     
-    for x in ar:
+    for x in ar: 
         count[x] = count.get(x,0) + 1
-        
-    for x in count.values():
-        count_sum += x//2
     
-    return count_sum 
-        
+    return(sum(x//2 for x in count.values()))        
         
 
 if __name__ == '__main__':
